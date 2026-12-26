@@ -11,11 +11,10 @@
 
 - 🏗️ **2+ years** building production React Native apps for iOS & Android
 - 📦 Shipped live apps to both **App Store & Google Play**
-- ⚡ Currently working at **Psquare Company** on field service & ERP platforms
+- ⚡ Currently building a travel booking app in **React Native**
 - 🔭 Exploring **LLMs and agentic AI** in mobile contexts
 - 💬 Ask me about **React Native, TypeScript, Offline-first architecture, CI/CD**
 - 📫 Reach me at **pintujha3401@gmail.com**
-- 🌐 Portfolio: [pintu-portfolio-black.vercel.app](https://pintu-portfolio-black.vercel.app/)
 
 ---
 
@@ -75,7 +74,7 @@
   <a href="https://www.linkedin.com/in/pintu9/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pintu9" height="30" width="40" />
   </a>
-  <a href="https://twitter.com/@PintuJha797578" target="_blank">
+  <a href="https://x.com/pintujha_15" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pintujha" height="30" width="40" />
   </a>
   <a href="https://instagram.com/pintujha15" target="_blank">
