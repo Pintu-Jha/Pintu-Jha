@@ -14,7 +14,7 @@
 - ⚡ Currently building a travel booking app in **React Native**
 - 🔭 Exploring **LLMs and agentic AI** in mobile contexts
 - 💬 Ask me about **React Native, TypeScript, Offline-first architecture, CI/CD**
-- 📫 Reach me at **pintujha3401@gmail.com**
+- 📫 Reach me at **pintujha286@gmail.com**
 
 ---
 
